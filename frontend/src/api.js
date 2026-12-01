@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL ?? "https://yulduzmanga.onrender.com/mangas";
+const API = import.meta.env.VITE_API_URL ?? "https://yulduzmanga.onrender.com/mangas/";
 
 async function req(path, opts) {
   const res = await fetch(API + path, opts);
